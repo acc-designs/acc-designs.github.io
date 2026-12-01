@@ -1,8 +1,10 @@
 [
   {
-    "listing": "/designflow/index.html",
+    "listing": "/articles/basics.html",
     "items": [
-      "/designflow/designflow1.html"
+      "/articles/article1.html",
+      "/articles/article2.html",
+      "/articles/article4.html"
     ]
   },
   {
@@ -14,11 +16,9 @@
     ]
   },
   {
-    "listing": "/articles/basics.html",
+    "listing": "/designflow/index.html",
     "items": [
-      "/articles/article1.html",
-      "/articles/article2.html",
-      "/articles/article4.html"
+      "/designflow/designflow1.html"
     ]
   }
 ]
