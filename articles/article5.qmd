@@ -1,0 +1,53 @@
+---
+title: "SKY130 MOS Small-SignalCharacterization"
+description: "This article presents the small-signal characterization of SKY130 NMOS transistors with different W/L ratios."
+author: "Amin Chegeni"
+date: 2026-12-10
+categories:
+  - SKY130
+docindex: 1
+bibliography: ../blb/references.bib
+csl: ../blb/ieee.csl
+notebook-view: false
+format: 
+  html: default
+  # pdf: 
+  #   documentclass: article
+---
+
+# Introduction
+
+DC sweep analysis based on overdrive voltage (Vov)
+
+# NMOS Vds = 1.8 V
+
+Note: Seep W/L from 10/0.15 um to 100/1.5 um. W/L is constant.
+
+{{< embed /data/notebooks/sky130_nmos_sweep_WL.ipynb#fig-gm_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_sweep_WL.ipynb#fig-gain_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_sweep_WL.ipynb#fig-ft_vov >}}
+
+# NMOS W/L = 10/0.15 um
+
+{{< embed /data/notebooks/sky130_nmos_W10L0u15.ipynb#fig-gm_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W10L0u15.ipynb#fig-id_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W10L0u15.ipynb#fig-gain_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W10L0u15.ipynb#fig-gds_vov >}}
+
+# NMOS W/L = 100/1.5 um
+
+{{< embed /data/notebooks/sky130_nmos_W100L1u5.ipynb#fig-gm_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W100L1u5.ipynb#fig-id_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W100L1u5.ipynb#fig-gain_vov >}}
+
+{{< embed /data/notebooks/sky130_nmos_W100L1u5.ipynb#fig-gds_vov >}}
+
+
+

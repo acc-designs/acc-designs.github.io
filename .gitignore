@@ -1,5 +1,5 @@
 /.quarto/
 **/*.quarto_ipynb
 /_site/
-/articles/articleTest.qmd
+/articles/_articleTest.qmd
 /_draft/
