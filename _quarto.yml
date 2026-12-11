@@ -25,6 +25,7 @@ website:
       contents: 
         - articles/index.qmd
         - articles/basics.qmd
+        - articles/pdk.qmd
 
     - title: "DesignFlow"
       contents:

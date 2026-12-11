@@ -1,0 +1,26 @@
+---
+title: "Process Design kits"
+
+
+listing:
+  contents: "article*.qmd"
+  type: table
+  fields:
+    - title
+    - description
+    - date
+    - docindex
+  field-display-names: 
+    docindex: "index"
+  include: 
+    categories: 
+      - "SKY130" 
+      - "IHP"   
+  sort: 
+    - "docindex asc"
+  filter-ui: false
+  sort-ui: false
+
+---
+
+List of Articles about **Process Design Kits (PDK)** and related topics.:
